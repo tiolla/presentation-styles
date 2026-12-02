@@ -1,0 +1,7 @@
+<svg aria-label="Лупа над нитью ДНК" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M148,150 L200,202" fill="none" stroke="#4A4C63" stroke-width="20" stroke-linecap="round"/>
+<circle cx="106" cy="106" r="62" fill="#DDE1FF"/>
+<path d="M78,74 C126,94 78,118 126,138" fill="none" stroke="#E0613C" stroke-width="11" stroke-linecap="round"/>
+<path d="M134,74 C86,94 134,118 86,138" fill="none" stroke="#2A3EA0" stroke-width="11" stroke-linecap="round"/>
+<circle cx="106" cy="106" r="62" fill="none" stroke="#2A3EA0" stroke-width="16"/>
+</svg>

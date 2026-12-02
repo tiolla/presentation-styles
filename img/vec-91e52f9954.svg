@@ -1,0 +1,8 @@
+<svg aria-label="Клетка с ядром" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<circle cx="120" cy="120" r="104" fill="#DDE1FF"/>
+<ellipse cx="68" cy="88" rx="20" ry="12" fill="#B7C1F7"/>
+<ellipse cx="176" cy="156" rx="22" ry="13" fill="#B7C1F7"/>
+<ellipse cx="86" cy="176" rx="16" ry="10" fill="#B7C1F7"/>
+<circle cx="112" cy="116" r="42" fill="#2A3EA0"/>
+<circle cx="112" cy="116" r="15" fill="#15172B"/>
+</svg>

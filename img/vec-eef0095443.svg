@@ -1,0 +1,10 @@
+<svg aria-label="Слои сетчатки: отслоённая сетчатка, субретинальное пространство с частицами, РПЭ и хороид" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M80,140 Q120,66 160,140 Z" fill="#DDE1FF"/>
+<path d="M24,140 L80,140 Q120,66 160,140 L216,140" fill="none" stroke="#B7C1F7" stroke-width="20" stroke-linecap="round"/>
+<rect x="24" y="152" width="192" height="12" rx="6" fill="#E0613C"/>
+<rect x="24" y="170" width="192" height="26" rx="10" fill="#B7C1F7"/>
+<circle cx="104" cy="122" r="7" fill="#2A3EA0"/>
+<circle cx="120" cy="106" r="7" fill="#2A3EA0"/>
+<circle cx="136" cy="122" r="7" fill="#2A3EA0"/>
+<circle cx="120" cy="132" r="7" fill="#2A3EA0"/>
+</svg>

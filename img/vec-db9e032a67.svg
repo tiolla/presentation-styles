@@ -1,0 +1,8 @@
+<svg aria-label="Мышечное волокно" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M58,124 C58,94 90,74 126,78 C164,82 186,106 184,130 C182,156 152,174 116,170 C82,166 58,152 58,124 Z" fill="#DDE1FF"/>
+<path d="M84,106 C112,112 140,116 170,112" fill="none" stroke="#B7C1F7" stroke-width="9" stroke-linecap="round"/>
+<path d="M78,130 C110,138 142,142 176,136" fill="none" stroke="#B7C1F7" stroke-width="9" stroke-linecap="round"/>
+<path d="M88,152 C116,160 142,162 172,156" fill="none" stroke="#B7C1F7" stroke-width="9" stroke-linecap="round"/>
+<path d="M44,112 C34,120 34,132 44,140" fill="none" stroke="#4A4C63" stroke-width="12" stroke-linecap="round"/>
+<path d="M196,104 C208,114 208,130 196,140" fill="none" stroke="#4A4C63" stroke-width="12" stroke-linecap="round"/>
+</svg>

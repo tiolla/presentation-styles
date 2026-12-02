@@ -1,0 +1,14 @@
+<svg aria-label="Иллюстрация: лёгкие и поджелудочная железа" width="560" height="600" viewBox="0 0 560 600" xmlns="http://www.w3.org/2000/svg">
+<circle cx="280" cy="300" r="270" fill="#F0EEE2"/>
+<rect x="266" y="70" width="28" height="140" rx="14" fill="#C0CF4C"/>
+<path d="M280 196 L214 262 M280 196 L346 262" stroke="#C0CF4C" stroke-width="22" stroke-linecap="round" fill="none"/>
+<path d="M248 168 C186 146 116 228 106 330 C98 402 128 444 180 444 C232 444 256 412 256 362 L256 190 C256 178 254 170 248 168 Z" fill="#586400"/>
+<path d="M312 168 C374 146 444 228 454 330 C462 402 432 444 380 444 C328 444 304 412 304 362 L304 190 C304 178 306 170 312 168 Z" fill="#586400"/>
+<path d="M150 300 C170 280 200 290 214 262" stroke="#7C8A1E" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M410 300 C390 280 360 290 346 262" stroke="#7C8A1E" stroke-width="8" stroke-linecap="round" fill="none"/>
+<circle cx="172" cy="368" r="26" fill="#DCEC66"/>
+<circle cx="172" cy="368" r="12" fill="#EEFF41"/>
+<path d="M140 504 C190 474 290 488 350 502 C390 512 420 502 440 488 C454 514 434 540 392 540 C322 540 252 530 182 534 C152 536 128 524 140 504 Z" fill="#3A6658"/>
+<circle cx="402" cy="516" r="16" fill="#BCECDA"/>
+<circle cx="402" cy="516" r="7" fill="#EEFF41"/>
+</svg>

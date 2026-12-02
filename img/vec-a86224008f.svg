@@ -1,0 +1,6 @@
+<svg aria-label="Иконка: ДНК" width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+<rect width="120" height="120" rx="36" fill="#586400"/>
+<path d="M40 20 C40 50 80 70 80 100" stroke="#EEFF41" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M80 20 C80 50 40 70 40 100" stroke="#FFFEF8" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M46 34 H74 M52 47 H68 M52 73 H68 M46 86 H74" stroke="#C0CF4C" stroke-width="5" stroke-linecap="round"/>
+</svg>

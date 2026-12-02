@@ -1,0 +1,5 @@
+<svg aria-label="Надпочечник" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M88,96 C130,96 160,124 160,160 C160,196 130,214 88,214 C108,194 114,182 114,156 C114,130 108,116 88,96 Z" fill="#DDE1FF"/>
+<path d="M88,96 C92,66 112,50 136,54 C160,58 170,78 162,98 C150,92 134,90 120,92 C108,94 96,94 88,96 Z" fill="#E0613C"/>
+<path d="M120,128 C132,140 132,160 120,176" fill="none" stroke="#B7C1F7" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg aria-label="Иконка: монитор с пульсом" width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+<rect width="120" height="120" rx="36" fill="#586400"/>
+<rect x="22" y="30" width="76" height="52" rx="10" fill="#FFFEF8"/>
+<path d="M30 58 H46 L52 44 L60 70 L68 52 L72 58 H90" stroke="#586400" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="50" y="82" width="20" height="10" fill="#FFFEF8"/>
+<rect x="40" y="90" width="40" height="8" rx="4" fill="#EEFF41"/>
+</svg>

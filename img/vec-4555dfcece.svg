@@ -1,0 +1,8 @@
+<svg aria-label="Шприц" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<rect x="26" y="112" width="40" height="20" rx="9" fill="#B7C1F7"/>
+<rect x="62" y="94" width="11" height="56" rx="5" fill="#B7C1F7"/>
+<rect x="70" y="100" width="96" height="44" rx="12" fill="#DDE1FF"/>
+<path d="M78,108 h58 v28 h-58 a8,8 0 0 1 -8,-8 v-12 a8,8 0 0 1 8,-8 Z" fill="#E0613C"/>
+<rect x="166" y="112" width="16" height="20" rx="5" fill="#B7C1F7"/>
+<rect x="182" y="119" width="44" height="7" rx="3.5" fill="#4A4C63"/>
+</svg>

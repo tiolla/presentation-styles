@@ -1,0 +1,8 @@
+<svg aria-label="Антитело" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M120,138 L120,208" fill="none" stroke="#2A3EA0" stroke-width="20" stroke-linecap="round"/>
+<path d="M120,138 L68,70" fill="none" stroke="#2A3EA0" stroke-width="20" stroke-linecap="round"/>
+<path d="M120,138 L172,70" fill="none" stroke="#2A3EA0" stroke-width="20" stroke-linecap="round"/>
+<circle cx="68" cy="70" r="16" fill="#E0613C"/>
+<circle cx="172" cy="70" r="16" fill="#E0613C"/>
+<circle cx="120" cy="138" r="14" fill="#B7C1F7"/>
+</svg>

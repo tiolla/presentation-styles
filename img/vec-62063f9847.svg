@@ -1,0 +1,10 @@
+<svg aria-label="Лабораторная мышь" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M48,146 C18,150 12,182 36,190" fill="none" stroke="#B7C1F7" stroke-width="9" stroke-linecap="round"/>
+<ellipse cx="114" cy="138" rx="74" ry="46" fill="#DDE1FF"/>
+<circle cx="190" cy="98" r="17" fill="#B7C1F7"/>
+<circle cx="186" cy="128" r="36" fill="#DDE1FF"/>
+<circle cx="199" cy="124" r="5" fill="#15172B"/>
+<circle cx="219" cy="137" r="6" fill="#E0613C"/>
+<path d="M94,178 L94,198" fill="none" stroke="#B7C1F7" stroke-width="14" stroke-linecap="round"/>
+<path d="M146,178 L146,198" fill="none" stroke="#B7C1F7" stroke-width="14" stroke-linecap="round"/>
+</svg>

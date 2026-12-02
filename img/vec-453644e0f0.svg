@@ -1,0 +1,9 @@
+<svg aria-label="Микроскоп" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<rect x="52" y="194" width="140" height="16" rx="8" fill="#4A4C63"/>
+<rect x="140" y="92" width="16" height="102" rx="8" fill="#4A4C63"/>
+<rect x="64" y="152" width="94" height="12" rx="6" fill="#B7C1F7"/>
+<rect x="86" y="144" width="50" height="8" rx="4" fill="#E0613C"/>
+<rect x="96" y="48" width="28" height="74" rx="12" fill="#2A3EA0"/>
+<rect x="84" y="32" width="46" height="18" rx="9" fill="#B7C1F7"/>
+<rect x="100" y="118" width="20" height="28" rx="8" fill="#4A4C63"/>
+</svg>

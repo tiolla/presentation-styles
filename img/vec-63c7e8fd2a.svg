@@ -1,0 +1,8 @@
+<svg aria-label="Трое пациентов, один выделен" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<circle cx="56" cy="100" r="22" fill="#B7C1F7"/>
+<rect x="30" y="132" width="52" height="66" rx="24" fill="#B7C1F7"/>
+<circle cx="184" cy="100" r="22" fill="#B7C1F7"/>
+<rect x="158" y="132" width="52" height="66" rx="24" fill="#B7C1F7"/>
+<circle cx="120" cy="86" r="26" fill="#2A3EA0"/>
+<rect x="90" y="124" width="60" height="74" rx="28" fill="#2A3EA0"/>
+</svg>

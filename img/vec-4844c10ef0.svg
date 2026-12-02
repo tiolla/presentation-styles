@@ -1,0 +1,6 @@
+<svg aria-label="Пробирка с кровью" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<rect x="90" y="26" width="60" height="24" rx="9" fill="#4A4C63"/>
+<rect x="96" y="50" width="48" height="162" rx="24" fill="#DDE1FF"/>
+<path d="M96,130 h48 v58 a24,24 0 0 1 -24,24 a24,24 0 0 1 -24,-24 Z" fill="#E0613C"/>
+<rect x="104" y="66" width="12" height="40" rx="6" fill="#FFFFFF"/>
+</svg>

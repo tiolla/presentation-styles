@@ -1,0 +1,5 @@
+<svg aria-label="Сердце" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M120,198 C36,140 44,76 90,64 C110,58 120,76 120,90 C120,76 130,58 150,64 C196,76 204,140 120,198 Z" fill="#DDE1FF"/>
+<path d="M120,90 C112,118 128,134 118,164" fill="none" stroke="#E0613C" stroke-width="10" stroke-linecap="round"/>
+<path d="M90,104 C104,112 108,126 104,142" fill="none" stroke="#B7C1F7" stroke-width="10" stroke-linecap="round"/>
+</svg>

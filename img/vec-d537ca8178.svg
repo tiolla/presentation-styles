@@ -1,0 +1,12 @@
+<svg aria-label="Капсид вируса с нитью ДНК внутри" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<circle cx="120" cy="120" r="112" fill="#DDE1FF"/>
+<circle cx="120" cy="60" r="30" fill="#B7C1F7"/>
+<circle cx="120" cy="180" r="30" fill="#B7C1F7"/>
+<circle cx="68" cy="90" r="30" fill="#B7C1F7"/>
+<circle cx="68" cy="150" r="30" fill="#B7C1F7"/>
+<circle cx="172" cy="90" r="30" fill="#B7C1F7"/>
+<circle cx="172" cy="150" r="30" fill="#B7C1F7"/>
+<circle cx="120" cy="120" r="30" fill="#2A3EA0"/>
+<path d="M72,112 Q96,80 120,112 T168,112" fill="none" stroke="#E0613C" stroke-width="9" stroke-linecap="round"/>
+<path d="M72,132 Q96,164 120,132 T168,132" fill="none" stroke="#DDE1FF" stroke-width="9" stroke-linecap="round"/>
+</svg>

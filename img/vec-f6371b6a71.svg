@@ -1,0 +1,6 @@
+<svg aria-label="Мозг" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M58,112 C58,66 96,42 134,46 C172,50 198,76 198,114 C198,154 166,188 126,188 C84,188 58,156 58,112 Z" fill="#DDE1FF"/>
+<path d="M96,72 C114,92 100,112 120,130" fill="none" stroke="#B7C1F7" stroke-width="11" stroke-linecap="round"/>
+<path d="M146,64 C154,96 142,118 162,140" fill="none" stroke="#B7C1F7" stroke-width="11" stroke-linecap="round"/>
+<path d="M118,188 C118,204 130,212 144,210" fill="none" stroke="#B7C1F7" stroke-width="13" stroke-linecap="round"/>
+</svg>

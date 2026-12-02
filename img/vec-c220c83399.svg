@@ -1,0 +1,7 @@
+<svg aria-label="Лёгкие" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M120,42 L120,100" fill="none" stroke="#4A4C63" stroke-width="14" stroke-linecap="round"/>
+<path d="M112,100 C74,100 52,132 52,172 C52,196 68,210 88,204 C108,198 112,178 112,152 Z" fill="#DDE1FF"/>
+<path d="M128,100 C166,100 188,132 188,172 C188,196 172,210 152,204 C132,198 128,178 128,152 Z" fill="#DDE1FF"/>
+<path d="M120,100 L92,128" fill="none" stroke="#B7C1F7" stroke-width="10" stroke-linecap="round"/>
+<path d="M120,100 L148,128" fill="none" stroke="#B7C1F7" stroke-width="10" stroke-linecap="round"/>
+</svg>

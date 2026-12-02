@@ -1,0 +1,11 @@
+<svg aria-label="Иллюстрация: коленный сустав с разрушенным хрящом" width="520" height="620" viewBox="0 0 520 620" xmlns="http://www.w3.org/2000/svg">
+<circle cx="260" cy="310" r="260" fill="#F0EEE2"/>
+<ellipse cx="260" cy="388" rx="196" ry="92" fill="#BCECDA"/>
+<path d="M216 40 H304 V250 C350 262 384 296 384 340 C384 362 364 372 342 372 H178 C156 372 136 362 136 340 C136 296 170 262 216 250 Z" fill="#FFFEF8" stroke="#77786A" stroke-width="4"/>
+<path d="M148 404 H372 C394 404 404 420 398 440 C388 472 346 488 300 494 V590 H220 V494 C174 488 132 472 122 440 C116 420 126 404 148 404 Z" fill="#FFFEF8" stroke="#77786A" stroke-width="4"/>
+<rect x="150" y="380" width="72" height="16" rx="8" fill="#586400"/>
+<rect x="244" y="380" width="22" height="16" rx="8" fill="#586400"/>
+<rect x="300" y="380" width="70" height="16" rx="8" fill="#586400"/>
+<circle cx="282" cy="350" r="9" fill="#C0CF4C"/>
+<circle cx="232" cy="420" r="7" fill="#C0CF4C"/>
+</svg>

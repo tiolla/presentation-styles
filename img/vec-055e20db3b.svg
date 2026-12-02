@@ -1,0 +1,6 @@
+<svg aria-label="Ребёнок" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M84,142 C66,152 56,170 58,188" fill="none" stroke="#B7C1F7" stroke-width="16" stroke-linecap="round"/>
+<path d="M156,142 C174,152 184,170 182,188" fill="none" stroke="#B7C1F7" stroke-width="16" stroke-linecap="round"/>
+<rect x="88" y="126" width="64" height="80" rx="30" fill="#2A3EA0"/>
+<circle cx="120" cy="82" r="36" fill="#B7C1F7"/>
+</svg>

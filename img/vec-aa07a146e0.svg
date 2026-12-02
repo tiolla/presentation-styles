@@ -1,0 +1,14 @@
+<svg aria-label="Иллюстрация: шприц и щит" width="520" height="560" viewBox="0 0 520 560" xmlns="http://www.w3.org/2000/svg">
+<circle cx="260" cy="280" r="260" fill="#F0EEE2"/>
+<path d="M260 96 L404 148 V272 C404 366 344 432 260 464 C176 432 116 366 116 272 V148 Z" fill="#3A6658"/>
+<path d="M260 132 L372 172 V272 C372 346 326 400 260 428 Z" fill="#2E554A"/>
+<path d="M200 284 L246 330 L330 236" stroke="#BCECDA" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g transform="rotate(-45 380 420)">
+<rect x="300" y="396" width="150" height="48" rx="12" fill="#FFFEF8" stroke="#77786A" stroke-width="4"/>
+<rect x="306" y="402" width="80" height="36" rx="8" fill="#C0CF4C"/>
+<rect x="450" y="408" width="44" height="24" rx="6" fill="#586400"/>
+<rect x="494" y="398" width="12" height="44" rx="6" fill="#586400"/>
+<rect x="262" y="414" width="38" height="12" rx="6" fill="#77786A"/>
+<rect x="222" y="418" width="44" height="4" rx="2" fill="#77786A"/>
+</g>
+</svg>
